@@ -1,0 +1,25 @@
+{
+  "template": "Template:AI-generated",
+  "template_aliases": [
+    "Template:AI Generated",
+    "Template:AI generated",
+    "Template:AI-generated",
+    "Template:Ai generated",
+    "Template:Ai-generated",
+    "Template:Aig",
+    "Template:ChatGPT",
+    "Template:LLM",
+    "Template:LLM-generated",
+    "Template:Llm"
+  ],
+  "category_root": "Category:Articles containing suspected AI-generated texts",
+  "namespaces": [
+    0
+  ],
+  "counts": {
+    "embeddedin": 2829,
+    "categories": 2821,
+    "total_unique": 2835
+  },
+  "generated_at": 1760011683
+}
